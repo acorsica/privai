@@ -5,7 +5,7 @@ author: "Jean Hugues Noël Robert, baron Mariani"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A."
 date: "2026-11-20"
 last_modified_at: "2026-11-20"
-version: "0.1"
+version: "0.2"
 status: "working-paper — proposition non certifiée et non signée"
 license: "CC BY-SA 4.0"
 language: fr
@@ -129,7 +129,58 @@ Pour être crédible, PrivAI doit publier des critères réfutables, des procéd
 
 La réussite technique de la passerelle **n'établit pas** que le modèle fournisseur, l'employeur ou le client a contractuellement accepté son usage ; l'absence de cette preuve est explicitement `unknown`.
 
-## 9. Références juridiques principales (France / UE, vérifiées le 20 novembre 2026)
+## 9. Coopération entre Twins personnels et collectifs
+
+**Précision du Principal, 20 novembre 2026 :** l'organisation peut elle-même disposer d'un `Cogentia Collective Twin`. Le CCC peut donc gouverner une **relation de pair à pair** entre Twin personnel et Twin collectif, utilisant les mandats, travaux, reçus et contrôles déjà prévus dans COP plutôt qu'une collection de passerelles spéciales entre comptes ChatGPT.
+
+Réutiliser la [frontière Inseme #30 — Twin Instance ↔ Twin Instance](https://github.com/JeanHuguesRobert/inseme/issues/30) et le [paquet Cogentia #342](https://github.com/JeanHuguesRobert/cogentia/issues/342). Une demande reçue n'est ni une acceptation, ni un mandat local, ni une preuve d'exécution. Chaque partie applique sa propre constitution, son mandat, ses droits de divulgation et ses règles d'admission.
+
+Un Twin individuel peut **héberger** des Twins ou représentations collectifs, et réciproquement un Twin collectif peut héberger des Twins ou représentations personnels. **Héberger n'est pas être le Principal, le propriétaire ou le mandataire légal du sujet représenté.** Il faut distinguer sujet, TwinRoot, instance déployée, hébergeur, organisation membre, agent responsable et autorité d'un acte. Aucune imbrication de déploiement ne crée d'autorité implicite.
+
+## 10. Financement et continuité des capacités
+
+Une entreprise pourrait financer ou cofinancer le Twin personnel (hébergement, mémoire, outils, modèles), par analogie économique avec un avantage social. **Financement ≠ propriété de la mémoire ≠ droit de gouverner le Twin.** Le contrat précise les sommes, les coûts, la durée, les conséquences d'un départ, la portabilité du Twin et les droits d'usage réellement accordés. L'analogie avec la mutuelle ne présume pas d'une qualification fiscale ou sociale identique.
+
+La personne peut être indisponible sans que le logiciel le soit : le Twin peut maintenir **des travaux préalablement autorisés, bornés et techniquement autonomes**. Il ne peut pas en déduire un droit de contracter à nouveau, de représenter juridiquement la personne ou d'outrepasser une suspension de mandat. **La continuité du service est distincte du travail du salarié pendant un arrêt maladie** : les règles d'indemnisation et d'activité non autorisée demeurent applicables à la personne et nécessitent une analyse juridique du montage concret. Voir [Assurance Maladie — arrêt des indépendants](https://www.ameli.fr/assure/droits-demarches/maladie-accident-hospitalisation/arret-travail-maladie/arret-travail-maladie-independants).
+
+## 11. « Embauchez mon jumeau numérique » — prestation de capacités sous mandat
+
+**Hypothèse économique distincte :** une personne pourrait proposer à une ou plusieurs organisations les **capacités de son Cogentia Personal Digital Twin**, sans nécessairement vendre directement son propre temps de travail. La formule *« Embauchez mon jumeau numérique, tarif horaire et au forfait sur demande »* est une accroche possible, **pas la qualification juridique** du service.
+
+| Situation | Rémunération | Contrat |
+| --- | --- | --- |
+| Salarié assisté de son Twin | Travail humain salarié | Contrat de travail, règles applicables |
+| Entreprise finançant le Twin de la personne | Accès à une capacité ou avantage négocié | Accord de financement et d'usage, régime à qualifier |
+| **Twin exploité comme prestataire de service** | Temps de calcul/service, livrables ou disponibilité | Contrat entre client et personne physique ou morale exploitant le Twin |
+
+Un Twin logiciel n'est **pas une personne juridique autonome** ; il n'est ni salarié, ni partie contractante, ni titulaire autonome de factures. Le prestataire juridique, la facturation, les obligations professionnelles et la responsabilité doivent être attribués à une personne ou organisation identifiable. Si la relation humaine réelle présente un **lien de subordination**, sa qualification peut relever du salariat, malgré un habillage en « prestation de Twin ». Sources : [Service Public — indépendant ou salarié](https://entreprendre.service-public.gouv.fr/vosdroits/F1691), [facturation des prestations](https://entreprendre.service-public.gouv.fr/vosdroits/F23208).
+
+### Modalités de service
+
+- **Tarif horaire** : définir et mesurer l'unité facturable (heure d'exécution active, capacité réservée, créneau de disponibilité, consommation de calcul), et **ne pas prétendre facturer du temps de travail humain inexistant**. Tracer interruption et reprise pour éviter les doublons.
+- **Forfait** : livrable, critères de réception, délais, plafond de ressources, corrections et traitement des échecs. Le résultat livré n'est pas nécessairement validé au seul motif qu'un calcul a réussi.
+- **Abonnement** : capacité garantie dans une enveloppe, quota, disponibilité mesurée, conditions de suspension et changement de tarif.
+- **Devis dynamique** : un agent peut préparer ou proposer des conditions sous mandat ; l'engagement contractuel exige des personnes dûment habilitées ou un mécanisme de conclusion juridiquement valide et effectivement autorisé.
+
+### Parcours entre deux Twins
+
+```text
+Twin collectif : besoin professionnel, budget, données et règles de sortie
+    -> sollicite une capacité du Twin personnel
+Twin personnel : propose faisabilité, tarif, durée, conditions et limites
+    -> accord des parties juridiquement habilitées
+COP de chaque côté : mandat et travail accepté, responsabilité identifiée
+    -> exécution, reçus, livraison, contrôle, corrections
+Prestataire juridique : facture / responsabilité / contestation
+```
+
+Les données et secrets d'affaires du client peuvent rester dans son environnement, lorsque l'exécution distante de la capacité le permet. Les informations privées du Twin personnel ne sont pas fournies en bloc. Lorsqu'un service implique un traitement de données personnelles, déterminer les responsables/sous-traitants réels et les accords requis ([CNIL — rôles RGPD](https://www.cnil.fr/fr/rgpd-comment-bien-identifier-son-role)).
+
+**Critères de réalité supplémentaires** : démontrer (1) un devis non engageant puis une acceptation autorisée, (2) un travail au forfait avec livrable utile, (3) la mesure d'une heure de service réellement définie et sans double facturation, (4) la continuité technique pendant l'absence sans requérir d'activité humaine interdite, (5) l'absence de fuite entre deux clients, (6) la résiliation avec conservation des obligations professionnelles et portabilité du Twin personnel. Tester sur des identités et données synthétiques avant toute offre réelle.
+
+**Frontière de programme :** ce modèle marchand est un prolongement prospectif du CCC, non un service déjà déployé ni une preuve de certification PrivAI. Il n'impose ni marketplace Cogentia, ni nouveau scheduler, ni reconnaissance d'une personnalité juridique au Twin. Le [CPKT de passerelle #342](https://github.com/JeanHuguesRobert/cogentia/issues/342) reste propriétaire du premier test technique ; l'offre commerciale fera l'objet d'un travail autonome uniquement lorsqu'une expérimentation spécifique sera décidée.
+
+## 12. Références juridiques principales (France / UE, vérifiées le 20 novembre 2026)
 
 - [Code du travail, art. L.1222-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900861/) : information préalable du salarié sur les dispositifs recueillant des informations personnelles.
 - [Code du travail, art. L.2312-38](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000035610273/) : information et consultation préalables du CSE sur les moyens de contrôle de l'activité des salariés, lorsque les conditions légales sont remplies.
