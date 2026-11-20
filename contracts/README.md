@@ -25,6 +25,10 @@ status: working-paper
 
 # KYS Contracts
 
+## Spécialisation proposée : coopération professionnelle
+
+Le [Contrat de confiance capacitaire (CCC)](contrat_confiance_capacitaire.md) est une **proposition de spécialisation** du modèle KYS pour un usage volontaire des capacités cognitives personnelles au service d’une organisation (BYOAI gouverné). Il protège réciproquement la personne et l’organisation, sans assimiler le secret des affaires à la vie privée ni présumer qu’une attestation PrivAI ou un contrat signé existe déjà. Le modèle commun décrit ci-dessous reste canonique.
+
 ## Objet
 
 Les contrats KYS définissent les conditions concrètes d’usage d’un profil KYS.
