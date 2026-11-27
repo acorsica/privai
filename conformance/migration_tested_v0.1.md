@@ -116,3 +116,6 @@ Cogentia est une candidate naturelle à la première démonstration open source,
 mais ne constitue pas le référentiel et ne peut pas se déclarer seule conforme.
 Le profil est ouvert à toute implémentation qui publie les preuves requises.
 
+## Prolongement de recherche — 27 novembre 2026
+
+Le [Nouveau Contrat Social](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md) étudie l'exil et l'asile cognitifs comme prolongements de la migration testée : coût de sortie, continuité fonctionnelle, accueil indépendant et coopération entre opérateurs. Ce renvoi ne modifie ni les invariants de ce profil ni son statut expérimental.
