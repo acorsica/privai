@@ -24,6 +24,8 @@ license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 language: fr
 status: working-paper
+last_modified_at: '2026-12-09'
+canonical_url: https://github.com/acorsica/privai/blob/main/README.md
 ---
 
 
@@ -31,6 +33,10 @@ status: working-paper
 
 **PrivAI** est une initiative en développement au sein de l’**Institut Mariani**,
 émanation recherche et développement de l’association **C.O.R.S.I.C.A.**
+
+**PrivAI Foundation** désigne le projet de future institution indépendante à vocation internationale. Sa finalité est la protection et le développement des libertés, des droits et de la souveraineté cognitive des personnes à l'âge de l'IA. Elle reste en préfiguration fonctionnelle ; ni sa personnalité juridique ni son portage juridique par C.O.R.S.I.C.A. ne sont établis. Voir le [statut institutionnel](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/institutional-status.md).
+
+PrivAI désigne l'initiative de recherche et ses référentiels ; le [Livre Vivant PrivAI](https://privai.acorsica.org/) en documente les travaux, les épreuves et les débats sans se confondre avec la future institution.
 
 Elle préfigure les conditions d’une **agence numérique portable et imputable** :
 une personne ou un collectif doit pouvoir conserver la maîtrise de ses traces,
@@ -56,6 +62,18 @@ Un changement de fournisseur ne devrait ni détruire la mémoire source, ni
 effacer un mandat, ni rendre un historique d’actes illisible ou impossible à
 reprendre.
 
+## Missions de la future fondation — orientations de préfiguration
+
+- **Protection cognitive** : traces, intimité intellectuelle, représentations et inférences.
+- **Liberté cognitive** : libre choix et substitution des instruments, modèles et agents.
+- **Souveraineté cognitive** : maîtrise des finalités, mémoires, mandats et actes.
+- **Équité cognitive** : accès effectif aux capacités, réduction des asymétries, pluralité.
+- **Exil et asile cognitifs** : sortie, restauration et accueil indépendants.
+- **Sûreté démocratique** : contrôle et contestabilité des pouvoirs augmentés par l'IA, publics comme privés.
+- **Assurance indépendante** : référentiels ouverts, mesures, épreuves, audits contradictoires et perspectives de certification.
+
+Ces orientations prolongent [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md) et le [Nouveau Contrat Social du 27 novembre 2026](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md). Le [réalignement documentaire du 9 décembre](https://github.com/acorsica/privai/issues/2) est autorisé par le Principal ; les propositions de droits et de gouvernance demeurent des propositions, non des compétences acquises ni des décisions constitutives. La [charte](charte.md) développe les principes et leurs statuts.
+
 ## Ce que PrivAI préfigure
 
 | Instrument | Question traitée | État |
@@ -78,7 +96,7 @@ complémentaires ; PrivAI ne dépend d’aucun stockage ou protocole particulier
 
 PrivAI maintient le référentiel, les profils et les épreuves publiques.
 **Cogentia** est appelée à en être une première implémentation open source de
-référence ; elle ne constitue pas la norme et ne s’auto-certifie pas.
+référence ; elle ne constitue pas la norme et ne s’auto-certifie pas. La future fondation doit pouvoir évaluer Cogentia comme toute autre implémentation, de manière indépendante, pluraliste et contradictoire. Son indépendance vaut aussi à l'égard des financeurs et des opérateurs. L'exécution autonome sous mandat ne confère pas la souveraineté ; l'autorité reste distincte de l'outil et du fournisseur.
 
 Le premier objectif de démonstration est un export puis import d’une instance
 de Twin entre deux environnements de modèles, avec conservation vérifiable du
