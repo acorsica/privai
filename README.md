@@ -84,6 +84,7 @@ Ces orientations prolongent [Democratic AI Safety](https://github.com/JeanHugues
 | [STAKE / GAGE](assurance/stake_gage.md) | Quelle autonomie de capacité a réellement été exercée ? | cadre de preuve |
 | [Assurance Data Pact](conformance/data_pact_assurance.md) | Que peut-on vérifier sur une donnée, le computing qui la traite et l’autorité applicable ? | cadre de conformance ouvert |
 | [Migration-Tested v0.1](conformance/migration_tested_v0.1.md) | Un agent peut-il migrer sans perdre ses invariants de gouvernance ? | préfiguration ouverte |
+| [Exile-Tested](conformance/exile_tested.md) | Peut-on partir sans coopération ultérieure de l'opérateur et trouver un accueil indépendant et non captif ? | profil candidat, non éprouvé |
 
 ## Solid et PrivAI
 
