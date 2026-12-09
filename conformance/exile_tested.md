@@ -7,7 +7,7 @@ last_modified_at: '2026-12-09'
 version: '0.1'
 license: CC BY-SA 4.0
 language: fr
-status: "working-paper — profil candidat, non adopté et non éprouvé"
+status: "working-paper — profil candidat non adopté et non éprouvé"
 document_role: source
 document_kind: framework
 visibility: public
