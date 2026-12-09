@@ -46,6 +46,7 @@ PrivAI documents fiduciary governance for personal traces, KYS profiles, digital
 | [KYS Contracts](../contracts/README.md) | this repo | Contractual usage framework for KYS profiles. |
 | [STAKE / GAGE](../assurance/stake_gage.md) | this repo | Evidence-based autonomy and resilience framework. |
 | [Migration-Tested v0.1](../conformance/migration_tested_v0.1.md) | this repo | Portable, accountable agent migration profile. |
+| [Exile-Tested](../conformance/exile_tested.md) | this repo | Candidate test profile for effective exit and independent, non-captive asylum; not yet tested. |
 | [Founding Evidence Partners](../sponsorship/README.md) | this repo | Bounded and independent sponsorship framework. |
 | [Corpus Status](corpus-status.md) | this repo | Generated corpus view. |
 
@@ -65,7 +66,7 @@ PrivAI documents fiduciary governance for personal traces, KYS profiles, digital
 | [Cooperative Web](https://github.com/JeanHuguesRobert/cogentia/issues/350) | Substitution and useful independent cooperation |
 | [Standalone VPS](https://github.com/JeanHuguesRobert/cogentia/issues/334) | Infrastructure substitutability and recovery |
 
-The existing [Migration-Tested](../conformance/migration_tested_v0.1.md), [Data Pact Assurance](../conformance/data_pact_assurance.md) and [STAKE/GAGE](../assurance/stake_gage.md) frameworks retain their own scope and status. Exile-Tested and independent asylum arrangements are research extensions, not new conformance profiles issued by this index.
+The existing [Migration-Tested](../conformance/migration_tested_v0.1.md), [Data Pact Assurance](../conformance/data_pact_assurance.md) and [STAKE/GAGE](../assurance/stake_gage.md) frameworks retain their own scope and status. [Exile-Tested](../conformance/exile_tested.md) now documents a candidate experimental profile; independent asylum arrangements remain research and test objectives, not established certification or institutional services.
 
 ## Related
 
