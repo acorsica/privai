@@ -1,4 +1,6 @@
 ---
+last_modified_at: '2026-12-09'
+canonical_url: https://github.com/acorsica/privai/blob/main/conformance/README.md
 title: Conformance PrivAI
 author: Jean Hugues Noël Robert
 date: '2026-08-23'
@@ -41,3 +43,5 @@ ou la provenance des données, le comportement vérifiable du computing qui les
 traite et l’autorité qui rend cet usage admissible. Il prépare des profils KYS
 et COP complémentaires, sans les confondre avec une certification
 institutionnelle déjà établie.
+
+[Exile-Tested](exile_tested.md) est une proposition expérimentale qui prolonge Migration-Tested sans en modifier les invariants. Elle distingue sortie effective sans coopération ultérieure de l'opérateur quitté, accueil indépendant (volet Asylum-Tested, nom candidat) et capacité de repartir. Les scénarios, seuils et niveaux de preuve sont à éprouver ; aucune certification n'est délivrée. Suivi : [PrivAI #3](https://github.com/acorsica/privai/issues/3).
