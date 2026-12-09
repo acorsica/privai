@@ -1,7 +1,7 @@
 ---
 title: Research Index - PrivAI
 description: Navigation index for the PrivAI repository in the C.O.R.S.I.C.A. corpus.
-last_modified_at: 2026-06-19T00:00:00.000Z
+last_modified_at: '2026-12-09'
 corpus_role: index
 document_role: index
 document_kind: research-index
@@ -27,11 +27,12 @@ license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 language: en
 status: working-paper
+canonical_url: https://github.com/acorsica/privai/blob/main/research/index.md
 ---
 
 # Research Index - PrivAI
 
-PrivAI documents fiduciary governance for personal traces, KYS profiles, digital twins, Cogentigrams and controlled projections of sensitive or personal corpora.
+PrivAI documents fiduciary governance for personal traces, KYS profiles, digital twins, Cogentigrams and controlled projections of sensitive or personal corpora. Its expanded research programme concerns cognitive freedom, sovereignty, equity, exile and asylum, democratic AI safety and independent assurance. See the [working charter](../charte.md) and [foundation prefiguration](../README.md). These are research and institutional design orientations, not established certification powers or adopted legal rights ([alignment packet](https://github.com/acorsica/privai/issues/2), 2026-12-09).
 
 ## Published
 
@@ -47,6 +48,24 @@ PrivAI documents fiduciary governance for personal traces, KYS profiles, digital
 | [Migration-Tested v0.1](../conformance/migration_tested_v0.1.md) | this repo | Portable, accountable agent migration profile. |
 | [Founding Evidence Partners](../sponsorship/README.md) | this repo | Bounded and independent sponsorship framework. |
 | [Corpus Status](corpus-status.md) | this repo | Generated corpus view. |
+
+## Doctrinal lineages and open research
+
+| Source | Relevance |
+|---|---|
+| [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md) | Human sovereignty and AI-augmented institutional power |
+| [New Social Contract (2026-11-27)](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md) | Universal cognitive capacity, independent safeguards, cognitive exile and asylum (candidate consolidation) |
+| [Principal Instrumental Freedom](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/principal_instrumental_freedom.md) | Legitimate instrument choice without manufacturing authority |
+| [Measuring Cognitive Sovereignty](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/measuring_cognitive_sovereignty.md) | Reproducible, multidimensional capability probes |
+| [DHITL Covenant](https://github.com/JeanHuguesRobert/marenostrum/blob/main/research/DHITL-COVENANT.md) | Living-human democratic sovereignty |
+| [Possibilism](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/POSSIBILISM.md) | Capacity, plurality, reversibility and anti-capture |
+| [Watch the Watchers](https://github.com/JeanHuguesRobert/inseme/blob/main/research/watch_the_watchers.md) | Proportionate accountability of oversight |
+| [Personal Twin MCP gateway](https://github.com/JeanHuguesRobert/cogentia/issues/342) | Cross-provider access under the same Principal's authority; implementation packet |
+| [KYS governance and protocol freeze](https://github.com/JeanHuguesRobert/cogentia/issues/208) | Separately governed measurement, inference, disclosure and action |
+| [Cooperative Web](https://github.com/JeanHuguesRobert/cogentia/issues/350) | Substitution and useful independent cooperation |
+| [Standalone VPS](https://github.com/JeanHuguesRobert/cogentia/issues/334) | Infrastructure substitutability and recovery |
+
+The existing [Migration-Tested](../conformance/migration_tested_v0.1.md), [Data Pact Assurance](../conformance/data_pact_assurance.md) and [STAKE/GAGE](../assurance/stake_gage.md) frameworks retain their own scope and status. Exile-Tested and independent asylum arrangements are research extensions, not new conformance profiles issued by this index.
 
 ## Related
 
