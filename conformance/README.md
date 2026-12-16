@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-09'
+last_modified_at: '2026-12-16'
 canonical_url: https://github.com/acorsica/privai/blob/main/conformance/README.md
 title: Conformance PrivAI
 author: Jean Hugues Noël Robert
@@ -33,6 +33,18 @@ Ils ne constituent pas encore une certification institutionnelle.
 L’ambition initiale est modeste et vérifiable : publier des assertions
 précises, leurs preuves, leurs limites et leur date de validité. Un résultat
 ne vaut que pour la version, le scénario et les dépendances indiqués.
+
+## Socle juridique et certifications volontaires
+
+Orientation précisée par le Principal le 16 décembre 2026 : l'instruction juridique des restrictions opposées aux utilisateurs constitue un volet de PrivAI qui précède l'établissement de critères de certification volontaire des offres des fournisseurs, selon leur degré d'ouverture et de non-capture.
+
+Le [dossier juridique sur les capacités assistées par ordinateur](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) instruit les obligations déjà opposables, les restrictions constatées et les voies de recours. Son argumentation reste exclusivement juridique et indépendante de toute adhésion à PrivAI. La qualification des obligations applicables précède la définition d'exigences volontaires supplémentaires ; la conformité au droit ne suffit pas à démontrer un degré élevé d'ouverture, et une certification privée ne dispense jamais du respect du droit.
+
+**Chantier de référentiel à instruire :** évaluer des offres identifiées (fournisseur, plan, version, canal, périmètre et date), et non attribuer indistinctement un label à toute une entreprise. Les axes candidats sont l'interopérabilité et le choix des instruments, la portabilité et la continuité fonctionnelle, la possibilité de sortie et de substitution, l'usage parallèle, la transparence des restrictions et la contestabilité. Réutiliser les profils et preuves existants, publier les critères, distinguer déclarations et résultats d'épreuves, et documenter les limites et coûts de substitution. Des degrés d'ouverture pourront être proposés après définition et validation des critères ; aucun niveau ni barème n'est adopté ici.
+
+La participation des fournisseurs au dispositif de certification envisagé est volontaire. Les mêmes critères ont vocation à s'appliquer à Cogentia et aux autres offres candidates, indépendamment des relations de financement ou de coopération. L'instruction juridique, elle, ne dépend pas d'une candidature à la certification.
+
+## Profils et épreuves existants
 
 Le premier profil est [Migration-Tested v0.1](migration_tested_v0.1.md).
 Il s’articule avec [STAKE / GAGE](../assurance/stake_gage.md), qui fournit

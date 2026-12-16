@@ -24,7 +24,7 @@ license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 language: fr
 status: working-paper
-last_modified_at: '2026-12-09'
+last_modified_at: '2026-12-16'
 canonical_url: https://github.com/acorsica/privai/blob/main/README.md
 ---
 
@@ -73,6 +73,10 @@ reprendre.
 - **Assurance indépendante** : référentiels ouverts, mesures, épreuves, audits contradictoires et perspectives de certification.
 
 Ces orientations prolongent [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md) et le [Nouveau Contrat Social du 27 novembre 2026](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md). Le [réalignement documentaire du 9 décembre](https://github.com/acorsica/privai/issues/2) est autorisé par le Principal ; les propositions de droits et de gouvernance demeurent des propositions, non des compétences acquises ni des décisions constitutives. La [charte](charte.md) développe les principes et leurs statuts.
+
+## Du droit applicable à l'assurance indépendante
+
+Le [volet juridique](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/right_to_computer_assisted_capabilities.md) instruit les restrictions aux capacités assistées par ordinateur au regard des obligations opposables aux fournisseurs. Il précède le chantier de [certifications volontaires selon le degré d'ouverture et de non-capture](conformance/README.md#socle-juridique-et-certifications-volontaires), orientation précisée le 16 décembre 2026. La qualification juridique reste indépendante de la participation à ce dispositif. Les futurs critères d'assurance, leurs degrés et leurs épreuves sont à élaborer à partir des référentiels ouverts existants.
 
 ## Ce que PrivAI préfigure
 
