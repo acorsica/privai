@@ -1,7 +1,7 @@
 ---
 title: Research Index - PrivAI
 description: Navigation index for the PrivAI repository in the C.O.R.S.I.C.A. corpus.
-last_modified_at: '2026-12-09'
+last_modified_at: '2026-12-17'
 corpus_role: index
 document_role: index
 document_kind: research-index
@@ -51,6 +51,8 @@ PrivAI documents fiduciary governance for personal traces, KYS profiles, digital
 | [Corpus Status](corpus-status.md) | this repo | Generated corpus view. |
 
 ## Doctrinal lineages and open research
+
+[Patrimoine Cognitif Personnel](patrimoine_cognitif_personnel.md) — capability-first research programme, education, professional continuity, cognitive health and personal funding. [Coordinating CPS packet #4](https://github.com/acorsica/privai/issues/4).
 
 | Source | Relevance |
 |---|---|

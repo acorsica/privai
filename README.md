@@ -24,12 +24,16 @@ license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 language: fr
 status: working-paper
-last_modified_at: '2026-12-16'
+last_modified_at: '2026-12-17'
 canonical_url: https://github.com/acorsica/privai/blob/main/README.md
 ---
 
 
 # PrivAI
+
+**Plus capables. Plus libres. Plus responsables.**
+
+Pouvoir apprendre avec une IA, conserver ce que l'on a construit avec elle et changer d'école, d'employeur ou de fournisseur sans perdre ses acquis légitimement portables : c'est l'ambition du [Patrimoine Cognitif Personnel](research/patrimoine_cognitif_personnel.md). PrivAI explore les garanties qui rendent possible cette continuité, de l'éducation à la transmission. [Chantier de recherche CPS #4](https://github.com/acorsica/privai/issues/4).
 
 **PrivAI** est une initiative en développement au sein de l’**Institut Mariani**,
 émanation recherche et développement de l’association **C.O.R.S.I.C.A.**

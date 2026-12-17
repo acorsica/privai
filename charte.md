@@ -2,7 +2,7 @@
 title: Charte PrivAI
 author: unknown
 canonical_url: https://github.com/acorsica/privai/blob/main/charte.md
-last_modified_at: '2026-12-09'
+last_modified_at: '2026-12-17'
 document_role: source
 document_kind: charter
 visibility: public
@@ -42,6 +42,8 @@ Elle préfigure une gouvernance fiduciaire, non extractive et démocratiquement 
 Le Principal a demandé le 9 décembre 2026 le réalignement documentaire de PrivAI ([paquet cognitif #2](https://github.com/acorsica/privai/issues/2)). La présente charte de travail rassemble les principes existants et les orientations de préfiguration issues du [Nouveau Contrat Social du 27 novembre](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md) et de [Democratic AI Safety](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md). L'autorisation de les documenter ne transforme pas les propositions normatives en droit positif, en engagements institutionnels ou en décisions substantielles déjà adoptées. La future **PrivAI Foundation** est un projet d'institution indépendante à vocation internationale ; sa personnalité juridique et son portage juridique ne sont pas établis. Voir le [statut institutionnel](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/privai/institutional-status.md).
 
 ## Finalité et missions de préfiguration
+
+**Orientation capacitante du 17 décembre 2026.** Les missions existantes sont également au service du [Patrimoine Cognitif Personnel](research/patrimoine_cognitif_personnel.md) : acquisition, conservation, enrichissement, choix de mobilisation et transmission des acquis légitimement portables. La continuité personnelle à travers les transitions éducatives, professionnelles et techniques est une propriété à éprouver. Le financement d'une capacité personnelle ne confère pas au financeur sa maîtrise ; les droits des tiers et les mandats restent distincts. Les modalités de santé et dotation cognitives sont des objets de recherche, non des droits sociaux institués.
 
 La finalité est que chacun puisse bénéficier de l'augmentation cognitive sans aliéner sa capacité de comprendre, de choisir, de décider, de contester, de coopérer et de transmettre. La protection des données est nécessaire, mais insuffisante : la concentration du calcul, de la mémoire, des moyens d'action et de la représentation peut produire une asymétrie de pouvoir entre personnes physiques et personnes morales augmentées par l'IA.
 
